@@ -5,3 +5,4 @@ data/
 
 # Build artifacts
 *.egg-info/
+.claude/cache/
